@@ -10,8 +10,9 @@
     align-items: center;
     justify-content: center;
     position: relative;
-    border: 10px solid #881010;
-    background-color: #881010;
+    border: 1px solid grey;
+    padding: 10px;
+    background-color: white;
     gap: 50%;
     max-height: 70px;
     overflow: visible;
@@ -23,6 +24,7 @@
     height: auto;
     background-color: whitesmoke;
     border-radius: 10%;
+    border: 1px solid grey;
 }
 
 .logo:hover {
@@ -32,6 +34,9 @@
 }
 
 .corpo {
-    background-color: grey;
+    background-color: white;
+    display: grid;
 }
+
+
 

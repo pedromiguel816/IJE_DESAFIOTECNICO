@@ -1,4 +1,6 @@
-*{
+@import url('https://fonts.googleapis.com/css2?family=Aboreto&family=Dongle&family=Gabarito:wght@400..900&family=New+Rocker&family=Tektur:wght@400..900&display=swap');
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -12,15 +14,14 @@
     position: relative;
     border: 1px solid grey;
     padding: 10px;
-    background-color: white;
-    gap: 50%;
-    max-height: 70px;
+    background-color: rgb(189, 181, 181);
+    max-height: 100px;
     overflow: visible;
 }
 
 .logo {
     margin-top: 5px;
-    max-width: 45px;
+    max-width: 70px;
     height: auto;
     background-color: whitesmoke;
     border-radius: 10%;
@@ -38,5 +39,244 @@
     display: grid;
 }
 
+.box-principal {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    margin-left: 50px;
+    padding-left: 10px;
+    margin-top: 50px;
+}
 
+.box-principal::before {
+    content: "";
+    position: absolute;
+    background-color: #881010;
+    left: 0;
+    top: 0;
+    width: 5px;
+    height: 100%;
+    border-radius: 14%;
+}
 
+.titulo {
+    font-style: bold;
+}
+
+.descricao {
+    color: rgb(70, 70, 70);
+}
+
+.titulo, .descricao {
+    font-family: "Gabarito", sans-serif;
+}
+
+.box {
+    display: flex;
+    flex-direction: row;
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+    gap: 30px;
+}
+
+.box1, .box2, .box3, .box4 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    height: 150px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgb(184, 181, 181);
+    border-radius: 3%;
+}
+
+.box1-2, .box2-2, .box3-2, .box4-2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.box1-1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#opcoes, #opcoes2 {
+    width: 100%;
+    height: 40px;
+    border-radius: 5%;
+    border: 1px solid rgb(184, 181, 181);
+    font-family: "Gabarito", sans-serif;
+    font-size: large;
+    color: rgb(70, 70, 70);
+}
+
+.box1-titulo, .box2-titulo, .box3-titulo, .box4-titulo {
+    font-family: "Gabarito", sans-serif;
+    font-weight: 300;
+    font-size: x-large;
+    color: rgb(70, 70, 70);
+}
+
+.info-cartao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.titulo-cartao {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contador {
+    font-family: "Gabarito", sans-serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: black;
+}
+.filtros {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 50px;
+}
+
+#opcoes:hover, #opcoes2:hover {
+    cursor: pointer;
+}
+
+.nova-tarefa {
+    margin-left: auto;
+    background-color: #881010;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.nova-tarefa:hover {
+    background-color: #650c0c;
+}
+
+.tabela-container {
+    margin: 30px 3%;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+.tabela-tarefas {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.tabela-tarefas th {
+    font-family: "Gabarito", sans-serif;
+    font-weight: 300;
+    font-size: x-large;
+    background-color: #e9e9e9;
+    padding: 20px;
+    color: rgb(70, 70, 70);
+}
+
+.tabela-tarefas td {
+    font-family: "Gabarito", sans-serif;
+    font-weight: 300;
+    font-size: large;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabela-tarefas tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.tabela-tarefas tbody tr:hover {
+    background-color: #f8f8f8;
+}
+
+.tabela-tarefas small {
+    color: #777;
+}
+
+.tabela-tarefas select {
+    font-family: "Gabarito", sans-serif;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.eliminar-tarefa {
+    background-color: transparent;
+    color: #881010;
+    border: 1px solid #881010;
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin-left: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.eliminar-tarefa:hover {
+    background-color: #881010;
+    color: white;
+}
+
+#janela-tarefa {
+    font-family: "Gabarito", sans-serif;
+    margin: auto;
+    padding: 30px;
+    width: 450px;
+    max-width: 90%;
+    border: none;
+    border-radius: 12px;
+}
+
+#janela-tarefa::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+#form-tarefa {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#form-tarefa input,
+#form-tarefa select {
+    font-family: "Gabarito", sans-serif;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#form-tarefa button {
+    font-family: "Gabarito", sans-serif;
+    background-color: #881010;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.tabela-tarefas .sem-tarefas {
+    text-align: center;
+    color: #777;
+}
